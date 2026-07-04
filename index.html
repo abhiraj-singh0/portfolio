@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script src="script.js"></script>
+  </head>
+
+  <body>
+    <div class="glow-background">
+      <div class="glow-blob glow-cyan"></div>
+      <div class="glow-blob glow-purple"></div>
+    </div>
+
+    <div class="contentwrapper">
+      <section id="home">
+        <nav class="navbar">
+          <div class="logo">
+            <h3 id="id1">RAJ</h3>
+          </div>
+
+          <!-- The Menu/Hamburger Button (Hidden on Desktop) -->
+          <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
+
+          <!-- Navigation Links -->
+          <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact Me</a></li>
+            <li><a href="#projects">Projects</a></li>
+          </ul>
+        </nav>
+
+        <div class="hero">
+          <div class="left-section">
+            Hi, I'm a
+            <span id="element"></span>
+            <h1 id="id2">Abhiraj Singh</h1>
+            <div>
+              <p>
+                I'm a Web Developer dedicated to building clean,
+                <br />
+                visually appealing, and highly functional web applications.
+                <br />
+                Backed by a strong foundation in modern technologies and
+                <br />
+                software engineering.
+              </p>
+              <a href="no_url" download="" class="resume-btn">Resume</a>
+            </div>
+          </div>
+
+          <div class="hero-image">
+            <img src="/images/pngProfile.png" alt="Profile Picture" />
+          </div>
+        </div>
+        <hr
+        />
+      </section>
+
+      <section id="about">
+        <div class="about-first">
+          <img src="/images/myProfile.png" />
+        </div>
+        <div class="about-second">
+          <div class="about-second-first">
+            <h2>About Me</h2>
+            <p style="padding-top: 20px" class="flow">
+              I am a Web Developer specializing in building scalable, secure,
+              <br />
+              and highly optimized web applications. While my primary focus
+              <br />
+              is web development, my goal is to bring creative ideas
+              <br />
+              to life and deliver seamless, scalable solution.
+            </p>
+          </div>
+          <div class="about-container">
+            <div class="tab-titles">
+              <p class="tab-links active-link" onclick="opentab('skills')">
+                Skills
+              </p>
+              <p class="tab-links" onclick="opentab('experience')">
+                Experience
+              </p>
+              <p class="tab-links" onclick="opentab('education')">Education</p>
+            </div>
+
+            <div class="tab-contents active-tab" id="skills">
+              <ul>
+                <li>
+                  <span>Web Development</span><br />HTML, CSS, JavaScript,
+                  Flask, SQLite
+                </li>
+                <li><span>Frontend & Database</span><br />React, MongoDB</li>
+                <li><span>AI/ML</span><br />Pandas, Scikit-learn (Basics)</li>
+                <li>
+                  <span>Programming Languages</span><br />C++, Python,
+                  JavaScript
+                </li>
+              </ul>
+            </div>
+
+            <div class="tab-contents" id="experience">
+              <ul>
+                <li>
+                  <span>June 2026 - July 2026</span><br />Full Stack Web Development Intern (AI Integration) at Orbinger India.
+                </li>
+                <li>
+                  <span>June 2025 - July 2025</span><br>Full Stack Web Development Intern (MERN) at Ardent Computech.
+                </li>
+              </ul>
+            </div>
+
+            <div class="tab-contents" id="education">
+              <ul>
+                <li>
+                  <span>2023 - 2027</span><br />Bachelor of Technology in Computer Science from RVSCET.
+                </li>
+                <li><span>2023</span><br />Senior Secondary Education(JAC Board).</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <hr />
+
+      <section id="contact">
+        
+          <div class="container">
+            <div class="row">
+              <!-- Left Side: Contact Details -->
+              <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+
+                <div class="contact-item">
+                  <div class="contact-info">
+                    <i class="fas fa-paper-plane"></i>
+                    <span>@example.com</span>
+                  </div>
+                  <div class="contact-info">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>0123456789</span>
+                  </div>
+                </div>
+
+                <div class="social-icons">
+                  <a href="#">
+                    <i class="fa-brands fa-facebook"></i></i>
+                  </a>
+                  <a href="https://github.com/abhiraj-singh0"
+                    ><i class="fa-brands fa-github"></i
+                  ></a>
+                  <a href="https://www.instagram.com/mr_ak_845/"
+                    ><i class="fab fa-instagram"></i
+                  ></a>
+                  <a
+                    href="https://www.linkedin.com/in/abhiraj-singh-836a2a308?utm_source=share&utm_
+                    campaign=share_via&utm_content=profile&utm_medium=android_app"
+                    ><i class="fab fa-linkedin"></i
+                  ></a>
+                </div>
+              </div>
+
+              <!-- Right Side: Contact Form -->
+              <div class="contact-right">
+                <form onsubmit="event.preventDefault(); sendMail();">
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Your Name"
+                    required
+                  />
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Your Email"
+                    required
+                  />
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="6"
+                    placeholder="Your Message"
+                    required
+                  ></textarea>
+                  <button type="submit" class="submit-btn" onclick="sendMail()">
+                    Submit
+                  </button>
+                  <div
+                    id="status-message"
+                    style="
+                      display: flex;
+                      justify-content: center;
+                      align-items: center;
+                      width: 100%;
+                      padding-top: 10px;
+                    "
+                  ></div>
+                </form>
+              </div>
+            </div>
+          </div>
+        
+      </section>
+
+      <hr />
+
+      <section class="projects-section" id="projects">
+  <h2 class="section-title">Projects</h2>
+  
+  <div class="projects-grid">
+    <div class="project-card">
+      <img src="/images/spam.png" alt="Project 1 Image">
+      <div class="project-overlay">
+        <div class="overlay-content">
+          <h3>Spam Detection(WIP)</h3>
+          <p>A full-stack web applications built with flask that detects and filters spam messages using machine learning.</p>
+          <a href="#" class="view-btn">View Project</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="/images/chatgpt.png" alt="Project 2 Image">
+      <div class="project-overlay">
+        <div class="overlay-content">
+          <h3>ChatGpt</h3>
+          <p>A full-stack AI chat interface built with React and MongoDB, featuring real-time message streaming and secure conversation history storage.</p>
+          <!-- <a href="#" class="view-btn">View Project</a> -->
+           <h3>Coming Soon</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="/images/zerodha.png" alt="Project 3 Image">
+      <div class="project-overlay">
+        <div class="overlay-content">
+          <h3>Zerodha Clone</h3>
+          <p>A high-performance trading platform clone utilizing React for real-time stock charts and MongoDB for robust portfolio data management.</p>
+          <!-- <a href="#" class="view-btn">View Project</a> -->
+           <h3>Coming Soon</h3>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <footer class="simple-footer">
+  <div class="footer-container">
+    <div class="footer-text">
+      <p>&copy; 2026 Raj. All rights reserved.</p>
+    </div>
+    
+    <div class="footer-socials">
+      <!-- You can replace the text with FontAwesome <i> tags if you prefer icons -->
+      <a href="https://github.com/abhiraj-singh0" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/abhiraj-singh-836a2a308?utm_source=share&utm_
+                    campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://leetcode.com/u/abhiraj_singh0/" target="_blank" rel="noopener noreferrer">LeetCode</a>
+    </div>
+  </div>
+</footer>
+
+
+    </div>
+
+    <script>
+      function opentab(tabname) {
+        let tablinks = document.getElementsByClassName("tab-links");
+        let tabcontents = document.getElementsByClassName("tab-contents");
+
+        for (let tablink of tablinks) {
+          tablink.classList.remove("active-link");
+        }
+        for (let tabcontent of tabcontents) {
+          tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+      }
+    </script>
+
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+
+    <script>
+      var typed = new Typed("#element", {
+        strings: [" Web Developer."],
+        typeSpeed: 50,
+      });
+    </script>
+
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
+    ></script>
+    <script type="text/javascript">
+      (function () {
+        emailjs.init({
+          publicKey: "S6FhxUf4A9Kua6D9P",
+        });
+      })();
+    </script>
+  </body>
+</html>

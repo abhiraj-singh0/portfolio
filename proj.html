@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<section class="projects-section">
+  <h2 class="section-title">Projects</h2>
+  
+  <div class="projects-grid">
+    <div class="project-card">
+      <img src="/images/mountain.jpg" alt="Project 1 Image">
+      <div class="project-overlay">
+        <div class="overlay-content">
+          <h3>E-Commerce Platform</h3>
+          <p>A full-stack responsive web application built with React and Node.js.</p>
+          <a href="#" class="view-btn">View Project</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="/images/profile.jpg" alt="Project 2 Image">
+      <div class="project-overlay">
+        <div class="overlay-content">
+          <h3>Weather App</h3>
+          <p>Real-time weather tracking using RESTful APIs and dynamic UI.</p>
+          <a href="#" class="view-btn">View Project</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="/images/star.jpg" alt="Project 3 Image">
+      <div class="project-overlay">
+        <div class="overlay-content">
+          <h3>Portfolio Website</h3>
+          <p>A modern, interactive portfolio demonstrating frontend design skills.</p>
+          <a href="#" class="view-btn">View Project</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+ <style>
+    /* ========================================================
+   Projects Section Layout
+   ======================================================== */
+.projects-section {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.section-title {
+  color: #00ffff; /* Your cyan theme color */
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  letter-spacing: 1px;
+}
+
+/* Uses CSS Grid to automatically adjust columns based on screen size */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ========================================================
+   Project Cards & Images
+   ======================================================== */
+.project-card {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden; /* Keeps the glowing border clean and constraints the zoomed image */
+  border: 2px solid rgba(0, 255, 255, 0.4); 
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.project-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease; /* Smooth transition for the zoom effect */
+}
+
+/* ========================================================
+   Hover Overlay Effects
+   ======================================================== */
+.project-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* A dark backdrop with slight transparency */
+  background: rgba(11, 17, 30, 0.85); 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0; /* Hidden by default */
+  transition: opacity 0.4s ease;
+}
+
+/* The content inside the overlay */
+.overlay-content {
+  color: #ffffff;
+  padding: 1.5rem;
+  transform: translateY(20px); /* Starts slightly lower */
+  transition: transform 0.4s ease;
+}
+
+.overlay-content h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #00ffff;
+}
+
+.overlay-content p {
+  font-size: 0.95rem;
+  line-height: 1.4;
+  margin-bottom: 1.5rem;
+  color: #cccccc;
+}
+
+/* ========================================================
+   The Button
+   ======================================================== */
+.view-btn {
+  display: inline-block;
+  padding: 0.6rem 1.5rem;
+  color: #ffffff;
+  text-decoration: none;
+  border: 1px solid #00ffff;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.view-btn:hover {
+  background: #00ffff;
+  color: #0b111e;
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.5);
+}
+
+/* ========================================================
+   Triggering the Hover State
+   ======================================================== */
+/* 1. Zoom the image slightly */
+.project-card:hover img {
+  transform: scale(1.1);
+}
+
+/* 2. Fade in the dark background */
+.project-card:hover .project-overlay {
+  opacity: 1;
+}
+
+/* 3. Slide the text up into place */
+.project-card:hover .overlay-content {
+  transform: translateY(0);
+}
+ </style>
+</body>
+</html>
+
